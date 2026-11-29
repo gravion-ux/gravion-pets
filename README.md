@@ -236,7 +236,7 @@ Best Friend → Partner in Crime → Family → Soulbound.
 
 ```bash
 python -m venv .venv && .venv/bin/pip install pytest
-.venv/bin/python -m pytest     # 69 tests: catalogue, cultures, evolution, mood, bond, companion API
+.venv/bin/python -m pytest     # 71 tests: catalogue, cultures, evolution, mood, bond, companion API
 node --test web/tests/web.test.mjs   # 7 web tests
 ```
 
