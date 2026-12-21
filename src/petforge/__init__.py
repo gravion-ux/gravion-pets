@@ -25,7 +25,7 @@ from .catalogue import (
 from .companion import Companion, PetForge
 from .models import CATEGORIES, CULTURES, FORM_TYPES, Action, Pet
 
-__version__ = "0.6.0"
+__version__ = "0.6.1"
 
 __all__ = [
     "CATEGORIES",

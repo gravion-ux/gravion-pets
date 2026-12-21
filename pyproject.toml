@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "petforge"
-version = "0.6.0"
+version = "0.6.1"
 description = "Forge a companion pet for your agent: 849 mythology companions with personality cores, a mood engine, bond levels, XP evolution, culture signature moves, and reactions to task outcomes."
 readme = "README.md"
 license = { text = "MIT" }
@@ -23,7 +23,9 @@ classifiers = [
 petforge = "petforge.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/gravion-ux/petforge"
+Homepage = "https://github.com/gravion-ux/gravion-pets"
+Repository = "https://github.com/gravion-ux/gravion-pets"
+Issues = "https://github.com/gravion-ux/gravion-pets/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

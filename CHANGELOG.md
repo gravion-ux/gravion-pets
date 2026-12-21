@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1 — 2026-12-21
+
+### Fixed
+
+- `pyproject.toml` Homepage pointed at the non-existent `gravion-ux/petforge` repository; corrected to `gravion-ux/gravion-pets` and added Repository/Issues URLs. The package name stays `petforge`.
+
 ## 0.6.0 — 2026-11-26
 
 - Catalogue expanded from 103 to **849 pets** across **26 culture
